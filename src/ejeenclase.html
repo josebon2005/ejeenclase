@@ -2,163 +2,123 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Sitio Personal</title>
+    <title>Mi Primera Página Web</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 20px;
-            background-color: #ffffff;
-            color: #333;
-            line-height: 1.6;
+            font-family: Arial;
+            margin: 20px;
         }
 
-        header {
-            text-align: center;
-            padding: 20px;
-            border-bottom: 2px solid #eee;
-        }
-
-        nav {
-            margin: 20px 0;
+        h1 {
+            color: blue;
             text-align: center;
         }
 
-        nav a {
-            color: #666;
+        .menu {
+            background-color: #f0f0f0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .menu a {
+            margin: 0 10px;
+            color: black;
             text-decoration: none;
-            margin: 0 15px;
-            padding: 5px;
         }
 
-        nav a:hover {
-            color: #000;
-            border-bottom: 2px solid #333;
-        }
-
-        .contenedor {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .tarjeta {
-            background-color: #f9f9f9;
-            padding: 20px;
+        .seccion {
+            background-color: #fff;
+            padding: 15px;
             margin: 20px 0;
-            border-radius: 5px;
+            border: 1px solid #ddd;
         }
 
         img {
-            max-width: 100%;
-            height: auto;
+            width: 100%;
+            max-width: 500px;
             display: block;
-            margin: 20px 0;
+            margin: 0 auto;
         }
 
         table {
             width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
+            border: 1px solid black;
         }
 
-        th, td {
-            padding: 10px;
-            border-bottom: 1px solid #ddd;
-            text-align: left;
+        td, th {
+            border: 1px solid black;
+            padding: 5px;
         }
 
         form {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
             margin: 20px 0;
         }
 
         input, textarea {
-            padding: 8px;
-            border: 1px solid #ddd;
-            border-radius: 4px;
+            width: 100%;
+            margin: 5px 0;
+            padding: 5px;
         }
 
         button {
-            background-color: #333;
+            background-color: blue;
             color: white;
             padding: 10px;
             border: none;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            margin-top: 40px;
-            border-top: 2px solid #eee;
         }
     </style>
 </head>
 <body>
-<header>
-    <h1>Mi Sitio Personal</h1>
-</header>
+<h1>Mi Primera Página Web</h1>
 
-<nav>
+<div class="menu">
     <a href="#inicio">Inicio</a>
     <a href="#sobre-mi">Sobre Mí</a>
     <a href="#contacto">Contacto</a>
-</nav>
-
-<div class="contenedor">
-    <section id="inicio">
-        <div class="tarjeta">
-            <h2>Bienvenidos</h2>
-            <p>¡Hola! Este es un ejemplo de un sitio web simple y elegante.</p>
-            <img src="https://via.placeholder.com/600x300" alt="Imagen de ejemplo">
-        </div>
-    </section>
-
-    <section id="sobre-mi">
-        <div class="tarjeta">
-            <h2>Mis Habilidades</h2>
-            <table>
-                <tr>
-                    <th>Habilidad</th>
-                    <th>Nivel</th>
-                </tr>
-                <tr>
-                    <td>HTML</td>
-                    <td>Avanzado</td>
-                </tr>
-                <tr>
-                    <td>CSS</td>
-                    <td>Intermedio</td>
-                </tr>
-            </table>
-        </div>
-    </section>
-
-    <section id="contacto">
-        <div class="tarjeta">
-            <h2>Contacto</h2>
-            <form>
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" required>
-
-                <label for="email">Email:</label>
-                <input type="email" id="email" required>
-
-                <label for="mensaje">Mensaje:</label>
-                <textarea id="mensaje" rows="4" required></textarea>
-
-                <button type="submit">Enviar</button>
-            </form>
-        </div>
-    </section>
 </div>
 
-<footer>
-    <p>© 2025 Mi Sitio Personal</p>
-</footer>
+<div id="inicio" class="seccion">
+    <h2>¡Bienvenidos!</h2>
+    <p>¡Hola! Esta es mi primera página web.</p>
+    <img src="https://via.placeholder.com/400x200" alt="Imagen de ejemplo">
+</div>
+
+<div id="sobre-mi" class="seccion">
+    <h2>Mis Habilidades</h2>
+    <table>
+        <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>Básico</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Básico</td>
+        </tr>
+    </table>
+</div>
+
+<div id="contacto" class="seccion">
+    <h2>Contacto</h2>
+    <form>
+        <label>Nombre:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Mensaje:</label>
+        <textarea rows="4"></textarea>
+
+        <button>Enviar</button>
+    </form>
+</div>
+
+<div style="text-align: center; margin-top: 20px;">
+    <p>© 2025 Mi Primera Página Web</p>
+</div>
 </body>
 </html>
